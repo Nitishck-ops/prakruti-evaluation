@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakruti - Discover Your Ayurvedic Constitution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Landing Section -->
+        <section id="landing" class="view active">
+            <div class="content-wrapper">
+                <h1 class="title">Discover Your Form</h1>
+                <p class="subtitle">An Ayurvedic journey to self-understanding.</p>
+                <button id="start-btn" class="btn primary-btn">Begin Evaluation</button>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="view hidden">
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="question-card" id="question-card">
+                <!-- Injected via JS -->
+            </div>
+            <div class="controls">
+                <button id="prev-btn" class="btn secondary-btn" disabled>Back</button>
+                <!-- Next button logic handled by option selection usually, but keeping for nav check -->
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section id="result" class="view hidden">
+            <div class="result-content">
+                <h2>Your Dominant Dosha is</h2>
+                <h1 id="dosha-title" class="dosha-reveal">Loading...</h1>
+                <p id="dosha-desc" class="dosha-description"></p>
+                
+                <div class="breakdown">
+                    <h3>Dosha Breakdown</h3>
+                    <div class="chart-container" id="chart-container">
+                        <!-- Simple bars injected here -->
+                    </div>
+                </div>
+
+                <div class="recommendations">
+                    <h3>Personalized Recommendations</h3>
+                    <ul id="recommendation-list"></ul>
+                </div>
+
+                <button id="restart-btn" class="btn secondary-btn">Retake Evaluation</button>
+            </div>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
